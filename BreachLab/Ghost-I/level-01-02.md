@@ -5,7 +5,7 @@
 > **Level:** 1 → 2                                                 
 > **Challenge Name:** Name Game                                    
 > **Category:** Linux Basics / Shell Quoting                           
-> **Points:** 12 points + 3 First Blood Bonus
+> **Points:** 12 points + 3 First Blood Bonus                      
 > **Date Completed:** 2026-12-06
 
  
