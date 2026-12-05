@@ -60,8 +60,9 @@ Each writeup covers:
  
 | Level | Completed | Notes |
 |-------|-----------|-------|
-| 0 → 1 |✅| passive recon , basic filesystem navigation|
-
+| 0 → 1 |✅| passive recon, basic filesystem navigation|
+| 1 → 2 |✅| shell quoting — `-`, `--help`, and space-containing filenames|
+ 
  
 ---
  
