@@ -1,13 +1,13 @@
 # Name Game — BreachLab Ghost Level 1 → 2
  
-> **Platform:** BreachLab
-> **Track:** Ghost
-> **Level:** 1 → 2
-> **Challenge Name:** Name Game
-> **Category:** Linux Basics / Shell Quoting
-> **Points:** [fill in]
-> **Date Completed:** [fill in]
-> **Why This Matters In The Real World:** Shell quoting is the foundation for shell injection, path traversal, and every real attack that abuses how operators pass arguments to other programs.
+> **Platform:** BreachLab                                          
+> **Track:** Ghost                                                 
+> **Level:** 1 → 2                                                 
+> **Challenge Name:** Name Game                                    
+> **Category:** Linux Basics / Shell Quoting                           
+> **Points:** 12 points + 3 First Blood Bonus
+> **Date Completed:** 2026-12-06
+
  
 ---
  

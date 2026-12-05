@@ -6,7 +6,7 @@
 > **Level:** 0 → 1  
 > **Challenge Name:** First Contact  
 > **Category:** Linux Basics / Reconnaissance  
-> **Points:** 100 pts + 25 First Blood Bonus  
+> **Points:** 10 pts + 3 First Blood Bonus  
 > **Date Completed:** 2026-11-14  
  
 ---
