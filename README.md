@@ -62,6 +62,7 @@ Each writeup covers:
 |-------|-----------|-------|
 | 0 → 1 |✅| passive recon, basic filesystem navigation|
 | 1 → 2 |✅| shell quoting — `-`, `--help`, and space-containing filenames|
+| 2 → 3 |✅| hidden dotfiles/directories — forensics-style enumeration past a normal `ls`|
  
  
 ---

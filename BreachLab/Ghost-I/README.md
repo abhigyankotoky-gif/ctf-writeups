@@ -12,6 +12,7 @@ Writeups for the Ghost wargame series on BreachLab. Each flag is the next level'
 |-------|------|--------|--------|---------|
 | 0 → 1 | First Contact | 100 + 25 | ✅ | [writeup](./level-00-01.md) |
 | 1 → 2 | Name Game | [fill in] | ✅ | [writeup](./level-01-02.md) |
+| 2 → 3 | In the Shadows | 14 + 3 | ✅ | [writeup](./level-02-03.md) |
  
  
 ---
