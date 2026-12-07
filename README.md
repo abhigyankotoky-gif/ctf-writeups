@@ -1,31 +1,30 @@
 # CTF Writeups
- 
+
 Personal archive of CTF challenge writeups. Every entry includes full solution walkthrough, dead ends, and what I actually learned — not just the flag.
- 
+
 ---
- 
+
 ## Platforms
- 
+
 | Platform | Focus Area | Status |
 |----------|-----------|--------|
 | [OverTheWire — Bandit](./OverTheWire/Bandit/) | Linux, Shell, SSH | In Progress |
 | [PicoCTF](./PicoCTF/) | Multi-category | In Progress |
-| [BreachLab Ghost](./BreachLab/Ghost/) | Web, Exploits | In Progress |
- 
+| [BreachLab Ghost](./BreachLab/Ghost/) | Forensics, Access Control | In Progress |
+
 ---
- 
+
 ## Repository Structure
- 
+
 ```
 ctf-writeups/
 ├── README.md
-├── _template.md                  
+├── _template.md
 │
 ├── OverTheWire/
 │   └── Bandit/
 │       ├── README.md             ← Index + progress tracker
 │       ├── level-00-01.md
-│       ├── level-01-02.md
 │       └── ...
 │
 ├── PicoCTF/
@@ -40,36 +39,40 @@ ctf-writeups/
 └── BreachLab/
     └── Ghost/
         ├── README.md
-        └── level-00-01.md
+        ├── level-00-01.md
+        ├── level-01-02.md
+        ├── level-02-03.md
+        └── level-03-04.md
 ```
- 
+
 ---
- 
+
 ## Writeup Philosophy
- 
+
 Each writeup covers:
 - What I observed and how I approached it
 - Commands used, with explanations (not just dumps)
 - Dead ends and wrong turns — the part most writeups skip
 - What the challenge actually taught me
+
 ---
- 
+
 ## Progress
- 
+
 ### BreachLab — Ghost
- 
+
 | Level | Completed | Notes |
 |-------|-----------|-------|
-| 0 → 1 |✅| passive recon, basic filesystem navigation|
-| 1 → 2 |✅| shell quoting — `-`, `--help`, and space-containing filenames|
-| 2 → 3 |✅| hidden dotfiles/directories — forensics-style enumeration past a normal `ls`|
- 
- 
+| 0 → 1 | ✅ | Passive recon, basic filesystem navigation |
+| 1 → 2 | ✅ | Shell quoting — `-`, `--help`, and space-containing filenames |
+| 2 → 3 | ✅ | Hidden dotfiles/directories — forensics-style enumeration past a normal `ls` |
+| 3 → 4 | ✅ | Group-based access control — using `id` and `find -group` to locate files readable by an analysts group |
+
 ---
- 
+
 ## How I Use This
- 
+
 - **During a challenge:** I take rough notes in a scratch file
 - **Right after solving:** I write the full writeup while it's fresh
 - **For review:** I re-read old writeups before trying similar challenges elsewhere
- 
+````_
