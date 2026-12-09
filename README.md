@@ -42,7 +42,8 @@ ctf-writeups/
         ├── level-00-01.md
         ├── level-01-02.md
         ├── level-02-03.md
-        └── level-03-04.md
+        ├── level-03-04.md
+        └── level-04-05.md
 ```
 
 ---
@@ -67,6 +68,7 @@ Each writeup covers:
 | 1 → 2 | ✅ | Shell quoting — `-`, `--help`, and space-containing filenames |
 | 2 → 3 | ✅ | Hidden dotfiles/directories — forensics-style enumeration past a normal `ls` |
 | 3 → 4 | ✅ | Group-based access control — using `id` and `find -group` to locate files readable by an analysts group |
+| 4 → 5 | ✅ | Usage of grep — using `grep` sift out the file with different format content in the logs |
 
 ---
 
