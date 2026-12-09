@@ -69,7 +69,7 @@ Each writeup covers:
 | 2 → 3 | ✅ | Hidden dotfiles/directories — forensics-style enumeration past a normal `ls` |
 | 3 → 4 | ✅ | Group-based access control — using `id` and `find -group` to locate files readable by an analysts group |
 | 4 → 5 | ✅ | Usage of grep — using `grep` sift out the file with different format content in the logs |
-
+| 5 → 6 | ✅ | Usage of nmap and nc — using `nmap` to sniff out open ports and `nc` to communicate with services running on those ports |
 ---
 
 ## How I Use This

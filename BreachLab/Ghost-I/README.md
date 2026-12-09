@@ -15,6 +15,7 @@ Writeups for the Ghost wargame series on BreachLab. Each flag is the next level'
 | 2 → 3 | In the Shadows | 14 + 3 | ✅ | [writeup](./level-02-03.md) |
 | 3 → 4 | Access Denied | 16 + 3 | ✅ | [writeup](./level-03-04.md) |
 | 4 → 5 | Signal in the Noise | 18 + 3 | ✅ | [writeup](./level-04-05.md) |
+| 5 → 6 | The Listener | 20 + 3 | ✅ | [writeup](./level-05-06.md) |
  
  
 ---
