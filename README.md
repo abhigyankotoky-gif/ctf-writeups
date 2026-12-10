@@ -71,6 +71,7 @@ Each writeup covers:
 | 4 → 5 | ✅ | Usage of grep — using `grep` sift out the file with different format content in the logs |
 | 5 → 6 | ✅ | Usage of nmap and nc — using `nmap` to sniff out open ports and `nc` to communicate with services running on those ports |
 | 6 → 7 | ✅ | Usage of env and base64 - using `env` to find hidden base64 encoded credentials and decode them with `base64`|
+| 7 → 8 | ✅ | Usage of hexdump and base64 encoding - using `xxd` and `base64` to get the original credential back from double layer encoding|
 ---
 
 ## How I Use This

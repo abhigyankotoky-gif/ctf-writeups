@@ -17,6 +17,7 @@ Writeups for the Ghost wargame series on BreachLab. Each flag is the next level'
 | 4 → 5 | Signal in the Noise | 18 + 3 | ✅ | [writeup](./level-04-05.md) |
 | 5 → 6 | The Listener | 20 + 3 | ✅ | [writeup](./level-05-06.md) |
 | 6 → 7 | Ghost in The Machine | 22 + 3 | ✅ | [writeup](./level-06-07.md) |
+| 7 → 8 | Lost In Translation | 24 + 3 | ✅ | [writeup](./level-07-08.md) |
  
  
 ---
