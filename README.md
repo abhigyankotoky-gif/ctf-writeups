@@ -79,4 +79,4 @@ Each writeup covers:
 - **During a challenge:** I take rough notes in a scratch file
 - **Right after solving:** I write the full writeup while it's fresh
 - **For review:** I re-read old writeups before trying similar challenges elsewhere
-````_
+````
