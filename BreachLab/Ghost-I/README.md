@@ -18,6 +18,7 @@ Writeups for the Ghost wargame series on BreachLab. Each flag is the next level'
 | 5 → 6 | The Listener | 20 + 3 | ✅ | [writeup](./level-05-06.md) |
 | 6 → 7 | Ghost in The Machine | 22 + 3 | ✅ | [writeup](./level-06-07.md) |
 | 7 → 8 | Lost In Translation | 24 + 3 | ✅ | [writeup](./level-07-08.md) |
+| 8 → 9 | Something's Running | 26 + 3 | ✅ | [writeup](./level-08-09.md) |
  
  
 ---
