@@ -74,6 +74,7 @@ Each writeup covers:
 | 7 → 8 | ✅ | Usage of hexdump and base64 encoding - using `xxd` and `base64` to get the original credential back from double layer encoding|
 | 8 → 9 | ✅ | Sniffing out running processes and using `ps` and `/proc` to find the hidden credential|
 | 9 → 10 | ✅ | Digging through a crashed program's core dump with `strings` and `grep` to pull out the leaked token |
+| 10 → 11 | ✅ | Finding the one token that appears only once in a log full of duplicates using `sort` and `uniq -u` |
 ---
 
 ## How I Use This
