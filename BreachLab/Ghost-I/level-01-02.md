@@ -19,7 +19,7 @@
 > Then figure out how.
  
 **Goal:** Retrieve the password for ghost2
-**Connect:** `ssh ghost1@204.168.229.209 -p 2222`
+**Connect:** `ssh ghost2@204.168.229.209 -p 2222`
  
 **Topics to read before:** `cat`, `ls`, `man`
  

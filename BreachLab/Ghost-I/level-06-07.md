@@ -16,7 +16,7 @@
 > He told himself the shell would forget them. It doesn't.          
  
 **Goal:** Retrieve the password for ghost7
-**Connect:** `ssh ghost6@204.168.229.209 -p 2222`
+**Connect:** `ssh ghost7@204.168.229.209 -p 2222`
  
 **Topics to read before:** `env`, `base64`, `config`
  

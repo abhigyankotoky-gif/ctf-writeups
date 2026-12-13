@@ -17,7 +17,7 @@
 > Pull the token — don't read raw bytes.                                        
  
 **Goal:** Retrieve the password for ghost10                                             
-**Connect:** `ssh ghost9@204.168.229.209 -p 2222`                                   
+**Connect:** `ssh ghost10@204.168.229.209 -p 2222`                                   
  
 **Topics to read before:** `strings`, `file`, `grep`
  

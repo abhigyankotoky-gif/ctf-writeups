@@ -17,7 +17,7 @@
 > But /proc remembers what the shell forgets.                                                       
  
 **Goal:** Retrieve the password for ghost9                                      
-**Connect:** `ssh ghost8@204.168.229.209 -p 2222`
+**Connect:** `ssh ghost9@204.168.229.209 -p 2222`
  
 **Topics to read before:** `ps`, `/proc`
  

@@ -17,7 +17,7 @@
 > The transmission file isn't what it looks like.                                           
  
 **Goal:** Retrieve the password for ghost8                          
-**Connect:** `ssh ghost7@204.168.229.209 -p 2222`                           
+**Connect:** `ssh ghost8@204.168.229.209 -p 2222`                           
  
 **Topics to read before:** `xxd`, `base64`
  
