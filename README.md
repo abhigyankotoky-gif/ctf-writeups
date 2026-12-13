@@ -60,7 +60,7 @@ Each writeup covers:
 
 ## Progress
 
-### BreachLab — Ghost
+### BreachLab — Ghost-I
 
 | Level | Completed | Notes |
 |-------|-----------|-------|
@@ -73,6 +73,7 @@ Each writeup covers:
 | 6 → 7 | ✅ | Usage of env and base64 - using `env` to find hidden base64 encoded credentials and decode them with `base64`|
 | 7 → 8 | ✅ | Usage of hexdump and base64 encoding - using `xxd` and `base64` to get the original credential back from double layer encoding|
 | 8 → 9 | ✅ | Sniffing out running processes and using `ps` and `/proc` to find the hidden credential|
+| 9 → 10 | ✅ | Digging through a crashed program's core dump with `strings` and `grep` to pull out the leaked token |
 ---
 
 ## How I Use This

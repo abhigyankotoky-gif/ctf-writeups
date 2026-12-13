@@ -19,6 +19,7 @@ Writeups for the Ghost wargame series on BreachLab. Each flag is the next level'
 | 6 → 7 | Ghost in The Machine | 22 + 3 | ✅ | [writeup](./level-06-07.md) |
 | 7 → 8 | Lost In Translation | 24 + 3 | ✅ | [writeup](./level-07-08.md) |
 | 8 → 9 | Something's Running | 26 + 3 | ✅ | [writeup](./level-08-09.md) |
+| 9 → 10 | Core Dump | 30 + 3 | ✅ | [writeup](./level-09-10.md) |
  
  
 ---
