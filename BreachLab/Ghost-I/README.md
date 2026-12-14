@@ -21,6 +21,7 @@ Writeups for the Ghost wargame series on BreachLab. Each flag is the next level'
 | 8 → 9 | Something's Running | 26 + 3 | ✅ | [writeup](./level-08-09.md) |
 | 9 → 10 | Core Dump | 30 + 3 | ✅ | [writeup](./level-09-10.md) |
 | 10 → 11 | Odd Token Out | 33 + 5 | ✅ | [writeup](./level-10-11.md) |
+| 11 → 12 | Unwrap The Stage | 36 + 5 | ✅ | [writeup](./level-11-12.md) |
  
 ---
  

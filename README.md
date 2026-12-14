@@ -75,6 +75,7 @@ Each writeup covers:
 | 8 → 9 | ✅ | Sniffing out running processes and using `ps` and `/proc` to find the hidden credential|
 | 9 → 10 | ✅ | Digging through a crashed program's core dump with `strings` and `grep` to pull out the leaked token |
 | 10 → 11 | ✅ | Finding the one token that appears only once in a log full of duplicates using `sort` and `uniq -u` |
+| 11 → 12 | ✅ | Peeling a three-layer bundle (tar, xz, gzip) one format at a time, using `file` to identify each layer before unpacking |
 ---
 
 ## How I Use This
