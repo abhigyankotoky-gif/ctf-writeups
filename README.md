@@ -76,6 +76,7 @@ Each writeup covers:
 | 9 → 10 | ✅ | Digging through a crashed program's core dump with `strings` and `grep` to pull out the leaked token |
 | 10 → 11 | ✅ | Finding the one token that appears only once in a log full of duplicates using `sort` and `uniq -u` |
 | 11 → 12 | ✅ | Peeling a three-layer bundle (tar, xz, gzip) one format at a time, using `file` to identify each layer before unpacking |
+| 12 → 13 | ✅ | Logging in as ghost13 with a leaked private key found in a `loot` folder, using `ssh -i` and public-key authentication |
 ---
 
 ## How I Use This
