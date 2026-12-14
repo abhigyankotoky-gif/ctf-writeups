@@ -19,11 +19,10 @@ Personal archive of CTF challenge writeups. Every entry includes full solution w
 ```
 ctf-writeups/
 ├── README.md
-├── _template.md
 │
 ├── OverTheWire/
 │   └── Bandit/
-│       ├── README.md             ← Index + progress tracker
+│       ├── README.md         ← Index + progress tracker
 │       ├── level-00-01.md
 │       └── ...
 │
@@ -39,6 +38,7 @@ ctf-writeups/
 └── BreachLab/
     └── Ghost/
         ├── README.md
+        ├── _TEMPLATE.md
         ├── level-00-01.md
         ├── level-01-02.md
         ├── level-02-03.md
