@@ -17,7 +17,7 @@
 > Identify first, unpack second. Keep going.                                    
  
 **Goal:** Retrieve the password for ghost12                                     
-**Connect:** `ssh ghost11@204.168.229.209 -p 2222`                          
+**Connect:** `ssh ghost12@204.168.229.209 -p 2222`                          
  
 **Topics to read before:** `file`, `tar`, `gzip`, `xz`                      
  
