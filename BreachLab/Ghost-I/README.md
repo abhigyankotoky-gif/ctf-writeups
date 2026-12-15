@@ -25,7 +25,8 @@ Writeups for the Ghost wargame series on BreachLab. Each flag is the next level'
 | 12 → 13 | Harvested Key | 39 + 5 | ✅ | [writeup](./level-12-13.md) |
 | 13 → 14 | Credential Broker | 42 + 5 | ✅ | [writeup](./level-13-14.md) |
 | 14 → 15 | TLS Only | 45 + 5 | ✅ | [writeup](./level-14-15.md) |
-| 15 → 16 | Ephemeral Port | 48 + 5 | ✅ | [writeup](./level-15-16.md) | 
+| 15 → 16 | Ephemeral Port | 48 + 5 | ✅ | [writeup](./level-15-16.md) |
+| 16 → 17 | Config Drift | 51 + 8 | ✅ | [writeup](./level-16-17.md) | 
 ---
  
 ## Notes
