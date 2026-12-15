@@ -24,6 +24,7 @@ Writeups for the Ghost wargame series on BreachLab. Each flag is the next level'
 | 11 → 12 | Unwrap The Stage | 36 + 5 | ✅ | [writeup](./level-11-12.md) |
 | 12 → 13 | Harvested Key | 39 + 5 | ✅ | [writeup](./level-12-13.md) |
 | 13 → 14 | Credential Broker | 42 + 5 | ✅ | [writeup](./level-13-14.md) |
+| 14 → 15 | TLS Only | 45 + 5 | ✅ | [writeup](./level-14-15.md) |
  
 ---
  

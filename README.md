@@ -78,6 +78,8 @@ Each writeup covers:
 | 11 → 12 | ✅ | Peeling a three-layer bundle (tar, xz, gzip) one format at a time, using `file` to identify each layer before unpacking |
 | 12 → 13 | ✅ | Logging in as ghost13 with a leaked private key found in a `loot` folder, using `ssh -i` and public-key authentication |
 | 13 → 14 | ✅ | Trading the current credential for the next one by talking to a broker service on TCP port 41310 with `nc` |
+| 14 → 15 | ✅ | Trading the current credential for the next one over an encrypted TLS connection on TCP port 41311 using `openssl s_client` |
+
 ---
 
 ## How I Use This

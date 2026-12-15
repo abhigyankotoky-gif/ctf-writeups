@@ -17,7 +17,7 @@
 > Find a CLI that speaks TLS, greet it.                                                 
  
 **Goal:** Retrieve the password for ghost15                                             
-**Connect:** `ssh ghost14@204.168.229.209 -p 2222`                                  
+**Connect:** `ssh ghost15@204.168.229.209 -p 2222`                                  
  
 **Topics to read before:** `openssl`, `openssl s_client`                                    
  
