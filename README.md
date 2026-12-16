@@ -81,6 +81,7 @@ Each writeup covers:
 | 14 → 15 | ✅ | Trading the current credential for the next one over an encrypted TLS connection on TCP port 41311 using `openssl s_client` |
 | 15 → 16 | ✅ | Scanning a range of 501 ports with `nc -zv` to find the one open service, then reaching it over TLS with `openssl s_client` |
 | 16 → 17 | ✅ | Comparing two daily snapshots of a host's authorized credentials with `diff` to find the one line that changed overnight |
+| 17 → 18 | ✅ | Getting past an account with no shell by sending one-off commands straight through `ssh user@host command` |
 
 ---
 
