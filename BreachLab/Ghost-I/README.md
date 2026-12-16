@@ -29,6 +29,7 @@ Writeups for the Ghost wargame series on BreachLab. Each flag is the next level'
 | 16 → 17 | Config Drift | 51 + 8 | ✅ | [writeup](./level-16-17.md) | 
 | 17 → 18 | NO Shell For You | 54 + 8 | ✅ | [writeup](./level-17-18.md) |
 | 18 → 19 | Wrong User | 57 + 8 | ✅ | [writeup](./level-18-19.md) |
+| 19 → 20 | Your First Script | 60 + 8 | ✅ | [writeup](./level-19-20.md) |
 ---
  
 ## Notes
