@@ -84,6 +84,7 @@ Each writeup covers:
 | 17 → 18 | ✅ | Getting past an account with no shell by sending one-off commands straight through `ssh user@host command` |
 | 18 → 19 | ✅ | Finding a setuid program owned by another user with `find -perm -4000`, then running it so it reads ghost19's credential for me |
 | 19 → 20 | ✅ | Writing my first bash loop to collect 26 password pieces from a service on port 30003 by index, and joining them into the credential |
+| 20 → 21 | ✅ | Finding a root cron job that briefly wrote a secret to a world-readable path, then catching it with a fast polling loop |
 ---
 
 ## How I Use This
