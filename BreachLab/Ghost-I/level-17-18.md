@@ -6,7 +6,7 @@
 > **Challenge Name:** No Shell for You                                                        
 > **Category:** SSH Remote Command Execution                                    
 > **Points:** 54 pts + 8 First Blood Bonus                                      
-> **Date Completed:** 2026-12-15                                                    
+> **Date Completed:** 2026-12-16                                                    
  
 ---
  
