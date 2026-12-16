@@ -82,6 +82,7 @@ Each writeup covers:
 | 15 → 16 | ✅ | Scanning a range of 501 ports with `nc -zv` to find the one open service, then reaching it over TLS with `openssl s_client` |
 | 16 → 17 | ✅ | Comparing two daily snapshots of a host's authorized credentials with `diff` to find the one line that changed overnight |
 | 17 → 18 | ✅ | Getting past an account with no shell by sending one-off commands straight through `ssh user@host command` |
+| 18 → 19 | ✅ | Finding a setuid program owned by another user with `find -perm -4000`, then running it so it reads ghost19's credential for me |
 
 ---
 
