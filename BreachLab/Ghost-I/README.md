@@ -32,6 +32,7 @@ Writeups for the Ghost wargame series on BreachLab. Each flag is the next level'
 | 19 → 20 | Your First Script | 60 + 8 | ✅ | [writeup](./level-19-20.md) |
 | 20 → 21 | Cron Discovery | 63 + 8 | ✅ | [writeup](./level-20-21.md) |
 | 21 → 22 | Secrets In History | 66 + 8 | ✅ | [writeup](./level-21-22.md) |
+| 22 | Graduation | 100 | ✅ | [writeup](./level-22.md) |
 ---
  
 ## Notes

@@ -86,6 +86,7 @@ Each writeup covers:
 | 19 → 20 | ✅ | Writing my first bash loop to collect 26 password pieces from a service on port 30003 by index, and joining them into the credential |
 | 20 → 21 | ✅ | Finding a root cron job that briefly wrote a secret to a world-readable path, then catching it with a fast polling loop |
 | 21 → 22 | ✅ | Finding a deploy key hardcoded in a tagged release candidate, still readable in git history with `git show` even after main was cleaned up |
+| 22 | ✅ | Recovering three shards with three different techniques from the track, binary extraction, base64, and a setuid helper, and submitting them to the graduation gatekeeper |
 ---
 
 ## How I Use This
